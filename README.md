@@ -4,7 +4,7 @@
 This Java program manages three types of vehicles (car, motorcycle, truck) and their drivers.
 
 - **Inheritance:** `Car`, `Motorcycle` and `Truck` extend `Vehicle`.
-- **Composition and aggregation:** each vehicle has a `Driver` object, and one driver can be used by many vehicles.
+- **Composition and aggregation:** each vehicle has a `Driver` field (has-a relationship). Drivers are created in `Main`, exist independently and can be shared by several vehicles, which is aggregation.
 - **Abstraction:** `Vehicle` is an abstract class with abstract methods.
 
 ## Class Hierarchy
