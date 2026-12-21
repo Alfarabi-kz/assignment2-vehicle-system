@@ -9,7 +9,7 @@ public class Motorcycle extends Vehicle {
 
     @Override
     public void startEngine() {
-        System.out.println(brand + " motorcycle (" + hasSidecar + "): engine started");
+        System.out.println(brand + " motorcycle (sidecar: " + hasSidecar + "): engine started");
     }
 
     @Override
